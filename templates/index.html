@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>BMI Calculator</title>
+</head>
+
+<body>
+    <h2>BMI Calculator</h2>
+
+    <form action="/" method="POST">
+        <label>Weight (kg): <input type="number" step="0.1" name="weight" required value="{{ weight }}"></label><br><br>
+        <label>Height (cm): <input type="number" step="0.1" name="height" required value="{{ height }}"></label><br><br>
+        <button type="submit">Calculate BMI</button>
+    </form>
+
+    {% if bmi %}
+    <h3>Your BMI: {{ bmi }}</h3>
+    <p>Category: <strong>{{ category }}</strong></p>
+    {% endif %}
+</body>
+
+</html>
